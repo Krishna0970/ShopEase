@@ -1,16 +1,70 @@
-# React + Vite
+# ShopEase – E-Commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, responsive e-commerce web application built using React.js. ShopEase provides a clean shopping experience with product browsing, product details, and shopping cart functionality.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Visit ShopEase](https://shopease-kappa-gilt.vercel.app/)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Modern and responsive user interface
+- Dynamic product listing using DummyJSON API
+- Product categories
+- Featured products
+- Product details page
+- Shopping cart functionality
+- Add to Cart from product cards
+- Quantity management
+- Live cart count in Navbar
+- Responsive navigation
 
-## Expanding the Oxlint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Router DOM
+- React Context API
+- Lucide React
+- DummyJSON API
+- Vercel
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd ShopEase
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## API
+
+Product data is fetched from [DummyJSON](https://dummyjson.com/products).
+
+## Deployment
+
+The application is deployed using Vercel.
+
+## Author
+
+Developed as a React.js frontend project.
